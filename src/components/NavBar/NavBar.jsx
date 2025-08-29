@@ -15,7 +15,7 @@ const NavBar = () => {
                     <li><Link to="/categoria/zapatillas">Zapatillas</Link></li>
                     <li><Link to="/categoria/accesorios">Accesorios</Link></li>
                 </ul>
-                <CartWidget />
+                <CartWidget /> 
             </nav>
         </header>
     );

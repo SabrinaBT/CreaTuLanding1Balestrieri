@@ -8,7 +8,7 @@ const ItemDetail = ({ producto }) => {
       <p>Precio: ${producto.precio}</p>
       <p>Categoría: {producto.categoria}</p>
 
-      <ItemCount stock={5} initial={1} />
+      <ItemCount stock={5} initial={1} /> 
     </div>
   );
 };

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-
+ 
 const Item = ({ producto }) => {
     return (
         <div style={{ border: "1px solid #ccc", padding: "1rem", width: "200px" }}>

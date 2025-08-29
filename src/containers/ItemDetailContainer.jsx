@@ -14,7 +14,7 @@ const ItemDetailContainer = () => {
         resolve(prod);
       }, 1000);
     });
-
+ 
     fetchProducto.then(resp => setProducto(resp));
   }, [id]);
 

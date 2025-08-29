@@ -16,7 +16,7 @@ const products = [
     imagen: "/img/pantalon-cargo.jpg"
   },
   {
-    id: 3,
+    id: 3, 
     nombre: "Campera de Jean",
     precio: 22000,
     categoria: "camperas",

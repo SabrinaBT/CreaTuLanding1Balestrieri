@@ -18,7 +18,7 @@ const ItemListContainer = ({ mensaje }) => {
         } else {
 
           resolve(products);
-        }
+        } 
       }, 1000);
     });
 
